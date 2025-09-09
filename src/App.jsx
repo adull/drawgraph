@@ -1,11 +1,10 @@
 
 
 import { useEffect } from 'react';
-import axios from 'axios';
 
 import Header from './components/Header';
-import Body from './components/Body';
 import Footer from './components/Footer';
+import DrawGraph from './components/DrawGraph';
 
 
 const App = () => {
@@ -15,7 +14,7 @@ const App = () => {
   return (
     <>
     <Header />
-    <Body />
+    <DrawGraph height={100} />
     <Footer />
     </>
   );

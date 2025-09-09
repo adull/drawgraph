@@ -1,7 +1,5 @@
-# React + Vite
+# Draw Graph
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Repo to create a react component that lets you draw a line, convert it to a ""path"", modify the path, and export it.
 
-I also added axios and tailwind. 
-
-`npm install` > `npm run dev` 
+Bootstrapped from [here](https://github.com/adull/vite-react-template) on September 9 2025
